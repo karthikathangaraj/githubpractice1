@@ -1,2 +1,6 @@
 hello git2
+<<<<<<< HEAD
 Line 2: Feature1 change
+=======
+Line 2: Master change
+>>>>>>> master
