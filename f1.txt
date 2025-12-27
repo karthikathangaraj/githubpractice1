@@ -1,2 +1,6 @@
 welcome to data git
+<<<<<<< HEAD
 new 1 data added to frontend 
+=======
+new data added for f1.txt
+>>>>>>> master
